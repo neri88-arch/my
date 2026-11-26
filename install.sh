@@ -15,7 +15,7 @@ set -e
 
 sudo pacman -Syu --noconfirm
 
-sudo pacman -S --needed --noconfirm base-devel distrobox virt-manager qemu podman tor zsh ttf-meslo-nerd git cmake fastfetch sl devtools cuda
+sudo pacman -S --needed --noconfirm base-devel distrobox virt-manager qemu podman tor zsh ttf-meslo-nerd git cmake fastfetch sl devtools
 sudo pacman -S --needed --noconfirm kitty unzip polkit-kde-agent qemu-desktop virt-viewer uv bat eza gwenview mpv btop qutebrowser dolphin zoxide 
 
 git clone https://aur.archlinux.org/paru.git && cd paru && makepkg -si --noconfirm && cd .. && rm -rf paru
@@ -52,10 +52,7 @@ sudo systemctl enable --now tor libvirtd iptables
 
 sudo chattr +i /etc/resolv.conf
 
-git clone https://github.com/ggerganov/llama.cpp
-cd llama.cpp && cmake -B build -DGGML_CUDA=ON && cmake --build build --config Release -j$(nproc)
-
-cd ~
+curl -fsSL https://unsloth.ai/install.sh | UNSLOTH_SKIP_AUTOSTART=1 sh
 
 echo "blacklist dmi-sysfs" | sudo tee /etc/modprobe.d/blacklist-dmi.conf >/dev/null
 echo "install dmi-sysfs /bin/false" | sudo tee -a /etc/modprobe.d/blacklist-dmi.conf >/dev/null
