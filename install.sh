@@ -52,6 +52,7 @@ sudo systemctl enable --now tor libvirtd iptables
 
 sudo chattr +i /etc/resolv.conf
 
+curl -LsSf https://hf.co/cli/install.sh | bash
 curl -fsSL https://unsloth.ai/install.sh | UNSLOTH_SKIP_AUTOSTART=1 sh
 
 echo "blacklist dmi-sysfs" | sudo tee /etc/modprobe.d/blacklist-dmi.conf >/dev/null
