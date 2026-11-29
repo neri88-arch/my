@@ -18,7 +18,7 @@ Minimal Arch Linux setup built around **niri** (a scrolling-tiling window manage
 | Category | App | Notes |
 |---|---|---|
 | Terminal | `kitty` | 80% opacity, MesloLGL Nerd Font |
-| Text editor | `zed` (`zeditor`) | |
+| Text editor | `none` (``) | |
 | Main browser | `zen-browser` | |
 | Secondary browser / AI agent | `qutebrowser` | opens `chat.qwen.ai` as a dedicated agent |
 | File manager | `dolphin` | |
