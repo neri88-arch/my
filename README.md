@@ -29,7 +29,7 @@ Minimal Arch Linux setup built around **niri** (a scrolling-tiling window manage
 | Login screen | `sddm` + `sddm-sugar-candy-git` theme | see [Manual steps](#manual-steps-after-installation) |
 | Virtualization | `virt-manager`, `qemu`, `libvirtd`, `distrobox`, `podman` | |
 | AUR helper | `paru` | installed automatically by the script |
-| AI/ML | `llama.cpp` | cloned and built with CUDA support |
+| AI/ML | `unsloth studio` | Installed via official script |
 
 ## Key bindings
 
@@ -39,7 +39,6 @@ CapsLock (`ISO_Level5_Shift`) + key → launches an application:
 |---|---|
 | `CapsLock + Q` | Kitty (single instance) |
 | `CapsLock + B` | Zen Browser |
-| `CapsLock + Z` | Zed |
 | `CapsLock + E` | Dolphin |
 | `CapsLock + V` | virt-manager |
 | `CapsLock + W` | qutebrowser → chat.qwen.ai |
